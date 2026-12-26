@@ -26,7 +26,7 @@
 - ⚡ Built an LLM automation platform that cut daily crew report prep from **20–45 minutes to under 5**
 - 🎙️ Built the complete AI pipeline (two-tier persona memory, voice replies, emotion detection) for a consumer AI character chat app
 - 🧪 Designed an LLM evaluation harness that raised pickup-list accuracy from **65% to about 85%**
-- 🛠️ Now building **Oraculus**, an AI-first quoting system for window and door companies
+- 🛠️ Now building **Oraculus**, an AI-first quoting system for window and door companies, and **AdDesk**, an ad-sales platform for Telegram channel owners
 - 📍 Based in Toronto, open to software engineering roles
 
 ---
@@ -97,6 +97,9 @@ Full AI pipeline in Python, FastAPI, Redis and PostgreSQL: two-tier persona memo
 ### 🔮 [Oraculus](https://github.com/cozimo-davinci/oraculus_quoting_system) *(working name)* · 🟢 In active development
 AI-first quoting system for window and door companies. An embedded AI agent composes a full quote from the product vault, size limits and product-specific rules; reps talk to it by text or voice. Live pricing shows cost, price and margin per line and per quote, with polished PDF estimates, quote versioning with rollback and parametric SVG drawings.<br>
 `React` `TypeScript` `Tailwind CSS` `Supabase` `Cloudflare`
+
+### 📣 AdDesk · 🟢 In development · 🔒 Private repo
+Platform for Telegram channel owners to sell ad spots, with honest performance metrics that show advertisers what each spot they bought actually delivered. Standard platform plus custom builds with add-ons for larger channels.
 
 ### 🪪 Identicuz · ⏸️ Paused
 Link-in-bio and digital business card platform: themed link and contact pages (with vCard download) that open from permanent QR codes, privacy-friendly analytics, passcode sign-in with peppered HMAC, and a theme engine that enforces WCAG contrast. 430 unit tests.<br>
