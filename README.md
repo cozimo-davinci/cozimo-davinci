@@ -1,121 +1,131 @@
 <!-- GitHub Profile README for cozimo-davinci -->
 
-<h1 align="center">Hey there, I'm Teimur aka Cozimo Davinci 👋</h1>
+<h1 align="center">Hey there, I'm Teimur 👋</h1>
 <p align="center">
-  <i>Full Stack Developer | React.js • Node.js • Fast API • ASP.NET • Nest JS • Next.js</i><br>
-  <i>Clean Code. Scalable Systems. Thoughtful Design.</i>
+  <b>Software Engineer · AI-Native Full-Stack Developer</b><br>
+  <i>TypeScript · React · Node.js · NestJS · Python · FastAPI</i><br>
+  <i>Toronto, Canada 🇨🇦</i>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,java,graphql,postgres,mongodb,docker,figma,dotnet,c#" alt="Tech Stack Icons" />
+  <a href="https://teimur-dev.netlify.app"><img src="https://img.shields.io/badge/Portfolio-teimur--dev-5DC54D?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/teimur-terchyyev-83195b206/"><img src="https://img.shields.io/badge/LinkedIn-Teimur_Terchyyev-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:teimur.terchiev@gmail.com"><img src="https://img.shields.io/badge/Email-teimur.terchiev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,vite,tailwind,nodejs,nestjs,express,fastapi&perline=10" alt="Languages and frameworks" /><br>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,redis,docker,gcp,aws,cloudflare,githubactions,git&perline=9" alt="Data, cloud and tooling" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 🎯 Passionate about building robust backends and seamless frontends  
-- 🧠 Currently learning GraphQL and mastering ASP.NET  
-- 🛠️ I enjoy solving real-world problems with technology  
-- ✨ Mix of creative frontend and rock-solid backend architecture  
-- 📍 Based in Canada 🇨🇦
+- 🧠 Full-stack engineer with **2 AI products shipped to production**
+- ⚡ Built an LLM automation platform that cut daily crew report prep from **20–45 minutes to under 5**
+- 🎙️ Built the complete AI pipeline (two-tier persona memory, voice replies, emotion detection) for a consumer AI character chat app
+- 🧪 Designed an LLM evaluation harness that raised pickup-list accuracy from **65% to about 85%**
+- 🛠️ Now building **Oraculus**, an AI-first quoting system for window and door companies
+- 📍 Based in Toronto, open to software engineering roles
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages** 
+**Languages**
 
-`JavaScript` `TypeScript` `Java` `Python` `C#`
+`TypeScript` `JavaScript` `Python` `SQL`
 
-**Frontend**  
+**Frontend**
 
-`React.js` `React Native (Expo)` `Tailwind CSS` `Angular` `Next.js` `HTML` `CSS`
+`React` `TanStack` `Zustand` `Vite` `Tailwind CSS` `HTML/CSS`
 
-**Backend**  
+**Backend**
 
-`Node.js` `Express.js` `Java Spring Boot` `REST APIs` `GraphQL` `Apollo Server` `ASP.NET`
+`Node.js` `Express` `NestJS` `FastAPI` `REST APIs` `Better Auth`
 
-**Databases**  
+**AI / ML**
 
-`MongoDB` `Supabase PostgreSQL` `Firebase` `SQL Server`
+`LLMs` `OpenAI API (GPT, Whisper)` `Google ADK` `Vertex AI` `Embeddings` `Vector Search` `LLM Evaluation` `Prompt Engineering` `ElevenLabs` `Hume AI`
 
-**Data Structures**
+**Databases**
 
-`Arrays` `Linked Lists` `Trees` `Graphs`
+`PostgreSQL` `Supabase` `Redis` `Drizzle ORM` `Kysely`
 
-**Algoritms**
+**Cloud & DevOps**
 
-`Binary Search` `Selection Sort` `Insertion Sort` 
+`GCP (Cloud Run, Cloud SQL, Cloud Scheduler, Secret Manager)` `AWS (EC2)` `Cloudflare (Workers, R2)` `Docker` `GitHub Actions` `Git`
 
-**Tools & Platforms**  
+**AI Coding Agents**
 
-`Git` `VSCode` `Postman` `Docker` `Firebase` `Figma` `Supabase` `GitHub Actions` `Visual Studio`
+`Claude Code` `Cursor` `Codex`
 
----
-
-## 🚀 Tech Stack Badges
-
-![React](https://img.shields.io/badge/React.js-61DAFB?logo=react&logoColor=black&style=for-the-badge)
-![React Native](https://img.shields.io/badge/React_Native_Expo-000020?logo=expo&logoColor=white&style=for-the-badge)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=for-the-badge)
-![Express.js](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white&style=for-the-badge)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white&style=for-the-badge)
-![Apollo Server](https://img.shields.io/badge/Apollo_Server-311C87?logo=apollographql&logoColor=white&style=for-the-badge)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white&style=for-the-badge)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?logo=dotnet&logoColor=white&style=for-the-badge)
-![C#](https://img.shields.io/badge/C%23-178600?logo=csharp&logoColor=white&style=for-the-badge)
-
+<p>
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Vertex_AI_·_Google_ADK-4285F4?logo=googlecloud&logoColor=white&style=for-the-badge" alt="Vertex AI and Google ADK" />
+  <img src="https://img.shields.io/badge/ElevenLabs-000000?logo=elevenlabs&logoColor=white&style=for-the-badge" alt="ElevenLabs" />
+  <img src="https://img.shields.io/badge/Hume_AI-FF6B35?style=for-the-badge" alt="Hume AI" />
+  <img src="https://img.shields.io/badge/TanStack-FF4154?logo=tanstack&logoColor=white&style=for-the-badge" alt="TanStack" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" alt="Zustand" />
+  <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?logo=drizzle&logoColor=black&style=for-the-badge" alt="Drizzle ORM" />
+  <img src="https://img.shields.io/badge/Better_Auth-000000?logo=betterauth&logoColor=white&style=for-the-badge" alt="Better Auth" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white&style=for-the-badge" alt="Claude Code" />
+</p>
 
 ---
 
-## 🧩 Featured Projects
+## 💼 Experience
 
-### 📱 [Progex – Job Application Tracking App](https://github.com/cozimo-davinci/Progex)
-Full-stack web application for effective and easy job application tracking and resume tailoring. Utilizing custom complex AI pipelines.
+**Automation Engineer** · Canadian Choice Windows & Doors · *June 2025 – October 2026*<br>
+AI automation platform that turns scattered calendar data into daily crew pickup lists. React, TypeScript, Zustand and Vite, a NestJS backend with Drizzle ORM, Cloud SQL PostgreSQL and Better Auth, a Google ADK / Vertex AI agent, deployed on GCP Cloud Run with Docker and GitHub Actions.
 
-### 🧾 [Spondex Employee Management System](https://github.com/cozimo-davinci/101412670_assignment2_COMP3133)  
-A full-stack employee management system built using Angular + Node.js, featuring authentication, employee records, and RESTful API design.
+**AI Software Engineer (Contract)** · Beetle Labs – F.L.A.R.E AI Character Chat Platform · *October 2025 – March 2026*<br>
+Full AI pipeline in Python, FastAPI, Redis and PostgreSQL: two-tier persona memory (embeddings + a 7-day short-term memory), ElevenLabs voice replies, Whisper transcription and Hume AI emotion detection. Deployed with Docker on AWS EC2.
 
-### 📦 [Product Management System (Spring Boot)](https://github.com/cozimo-davinci/Product-Management-System)  
-Backend system to manage product inventories with Spring Boot and RESTful endpoints.
+**Mobihelp Tutor / Teaching Assistant** · George Brown College · *September 2023 – April 2025*
+
+**Software Engineering Intern (QA)** · BoatLink · *September 2022 – May 2023*
+
+> Most of my client work lives in private repos. The write-ups (what I built, what broke, what I learned) are on my [portfolio](https://teimur-dev.netlify.app):<br>
+> [Crew Automation](https://teimur-dev.netlify.app/work/crew-automation/) · [F.L.A.R.E](https://teimur-dev.netlify.app/work/flare/) · [3D Door Configurator](https://teimur-dev.netlify.app/work/door-configurator/)
+
+---
+
+## 🧩 Personal Projects
+
+### 🔮 [Oraculus](https://github.com/cozimo-davinci/oraculus_quoting_system) *(working name)* · 🟢 In active development
+AI-first quoting system for window and door companies. An embedded AI agent composes a full quote from the product vault, size limits and product-specific rules; reps talk to it by text or voice. Live pricing shows cost, price and margin per line and per quote, with polished PDF estimates, quote versioning with rollback and parametric SVG drawings.<br>
+`React` `TypeScript` `Tailwind CSS` `Supabase` `Cloudflare`
+
+### 🪪 Identicuz · ⏸️ Paused
+Link-in-bio and digital business card platform: themed link and contact pages (with vCard download) that open from permanent QR codes, privacy-friendly analytics, passcode sign-in with peppered HMAC, and a theme engine that enforces WCAG contrast. 430 unit tests.<br>
+`React` `TypeScript` `TanStack Start` `Tailwind CSS` `Kysely` `PostgreSQL (Neon)` `Cloudflare Workers` `R2`
+
+### 📱 [Progex](https://github.com/cozimo-davinci/Progex)
+Full-stack job application tracker with AI pipelines for resume tailoring.
+
+<details>
+<summary>Earlier projects</summary>
+
+- 🧾 [Spondex Employee Management System](https://github.com/cozimo-davinci/101412670_assignment2_COMP3133): Angular + Node.js with authentication and a REST API
+- 📦 [Product Management System](https://github.com/cozimo-davinci/Product-Management-System): Spring Boot backend for product inventories
+
+</details>
 
 ---
 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <picture style={{margin-bottom: 1em;}}>
-    <source 
-      srcset="https://github-readme-stats.vercel.app/api?username=cozimo-davinci&show_icons=true&theme=light" 
-      media="(prefers-color-scheme: light)" />
-    <source 
-      srcset="https://github-readme-stats.vercel.app/api?username=cozimo-davinci&show_icons=true&theme=tokyonight" 
-      media="(prefers-color-scheme: dark)" />
-    <img src="https://github-readme-stats.vercel.app/api?username=cozimo-davinci&show_icons=true" />
-  </picture>
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cozimo-davinci&layout=compact&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=cozimo-davinci&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
 
-## 📫 Let’s Connect!
+## 🎓 Education
 
-- 🌐 [Portfolio](https://teimur-dev.netlify.app)
-- 💼 [LinkedIn](https://www.linkedin.com/in/teimur-terchyyev-83195b206/)
-- ✉️ Email: teimur.terchiev@gmail.com
-
----
-
-## ⚡ Fun Fact
-
-I love blending logic with creativity — from backend APIs to mobile UIs. Outside of code, you’ll find me exploring AI, UI design, or geeking out over tech documentaries. Additionally, I like to create crazy AI pipelines that are mind-boggling and useful.
+**Ontario College Advanced Diploma, Computer Science** · George Brown College · *2022 – 2025* · GPA 3.6
 
 ---
 
