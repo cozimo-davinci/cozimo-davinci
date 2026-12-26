@@ -99,7 +99,7 @@ AI-first quoting system for window and door companies. An embedded AI agent comp
 `React` `TypeScript` `Tailwind CSS` `Supabase` `Cloudflare`
 
 ### 📣 AdDesk · 🟢 In development · 🔒 Private repo
-Platform for Telegram channel owners to sell ad spots, with honest performance metrics that show advertisers what each spot they bought actually delivered. Standard platform plus custom builds with add-ons for larger channels.
+Platform for Telegram channel owners to sell ad spots, with honest performance metrics that show advertisers what each spot they bought actually delivered. A standard platform, plus custom builds with add-ons on top.
 
 ### 🪪 Identicuz · ⏸️ Paused
 Link-in-bio and digital business card platform: themed link and contact pages (with vCard download) that open from permanent QR codes, privacy-friendly analytics, passcode sign-in with peppered HMAC, and a theme engine that enforces WCAG contrast. 430 unit tests.<br>
